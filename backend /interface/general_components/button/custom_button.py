@@ -8,8 +8,14 @@ class CustomButton:
 
     def render(self):
         button_template = '''
-        <button style="background-color: {{ color }}; font-size: {{ size }};">
+        <button type="submit"
+                style="background-color: {{ color }}; font-size: {{ size }};">
             {{ label }}
         </button>
         '''
-        return render_template_string(button_template, label=self.label, color=self.color, size=self.size)
+        return render_template_string(
+            button_template,
+            label=self.label,
+            color=self.color,
+            size=self.size
+        )
