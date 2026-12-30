@@ -2,9 +2,6 @@
 
 > https://pexon.atlassian.net/wiki/spaces/PXP/pages/213025867/Homework
 
-# CHAPTER 1 || SOURCE || CHAPTER 1
-
-
 
 # CHAPTER 2 || REQUIREMENTS TEXT || CHAPTER 2 
 Create a Python Backend application with Flask. The goal is for an employee at Pexon to be able to store all of their certifications in a small WebApp. 
@@ -35,5 +32,4 @@ Requirements
 
     It is enough if the app runs locally, you do not have to deploy it to AWS / Azure. 
 
-    Optionally, you can also use a beautiful frontend and expand the app according to your mood.
-# CHAPTER 2 || REQUIREMENTS TEXT || CHAPTER 2 
+
