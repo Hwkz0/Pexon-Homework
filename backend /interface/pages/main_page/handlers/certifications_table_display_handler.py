@@ -1,9 +1,8 @@
-from services.users.users_service import UsersService
 from services.certifications.certifications_service import CertificationsService
-
+from services.users.users_service import UsersService
 from utils.consts.FILE_PATH_STORAGE_CONSTS import (
+    FILE_PATH_CERTIFICATIONS,
     FILE_PATH_USERS,
-    FILE_PATH_CERTIFICATIONS
 )
 
 

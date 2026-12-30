@@ -1,5 +1,6 @@
 from flask import render_template_string
 
+
 class CustomDropdown:
     def __init__(self, name, options, placeholder="Select user", width="200px"):
         self.name = name

@@ -1,5 +1,6 @@
 from flask import render_template_string
 
+
 class CustomTableDisplay:
     def __init__(self, data, headers):
         self.data = data

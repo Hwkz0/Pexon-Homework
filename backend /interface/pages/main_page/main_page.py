@@ -1,14 +1,15 @@
 from interface.general_components.button.custom_button import CustomButton
+from interface.general_components.dropdown.custom_dropdown import CustomDropdown
 from interface.general_components.input.custom_input_box import CustomInputBox
 from interface.general_components.label.custom_label import CustomLabel
-from interface.general_components.dropdown.custom_dropdown import CustomDropdown
-from interface.general_components.structured_data.table.custom_table_display import CustomTableDisplay
-
+from interface.general_components.structured_data.table.custom_table_display import (
+    CustomTableDisplay,
+)
 from interface.pages.main_page.handlers.certifications_table_display_handler import (
-    CertificationsTableDisplayHandler
+    CertificationsTableDisplayHandler,
 )
 from interface.pages.main_page.handlers.users_dropdown_selector_handler import (
-    UsersDropdownSelectorHandler
+    UsersDropdownSelectorHandler,
 )
 
 

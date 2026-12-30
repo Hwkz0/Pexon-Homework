@@ -1,8 +1,7 @@
-from flask import Flask, request, redirect, url_for
+from flask import Flask, redirect, request, url_for
 
 from interface.pages.main_page.main_page import MainPage
 from services.certifications.certifications_service import CertificationsService
-
 from utils.consts.FILE_PATH_STORAGE_CONSTS import FILE_PATH_CERTIFICATIONS
 
 app = Flask(__name__)

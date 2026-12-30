@@ -10,8 +10,4 @@ class ReadData:
         workbook = openpyxl.load_workbook(self.file_path)
         sheet = workbook.active
 
-        data = []
-        for row in sheet.iter_rows(values_only=True):
-            data.append(row)
-
-        return data
+        return list(sheet.iter_rows(values_only=True))

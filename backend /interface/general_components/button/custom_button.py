@@ -1,5 +1,6 @@
 from flask import render_template_string
 
+
 class CustomButton:
     def __init__(self, label, color, size):
         self.label = label

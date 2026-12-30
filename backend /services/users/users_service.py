@@ -1,6 +1,7 @@
 from database.parsing.read_data import ReadData
 from models.model_users import Users
 
+
 class UsersService:
     def __init__(self, file_path):
         self.reader = ReadData(file_path)
