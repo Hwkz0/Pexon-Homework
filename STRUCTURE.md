@@ -20,7 +20,7 @@ Cons
 
 # CHAPTER 3 || FILE STRUCTURE || CHAPTER 3 
 
-
+```bash
 ├── backend/
 │   ├── main.py                       # Application entry point
 │   ├── requirements.txt              # Python dependencies
@@ -77,7 +77,7 @@ Cons
 ├── README.md                         # Project overview and setup
 ├── REQUIREMENTS.md                   # Functional and technical requirements
 └── STRUCTURE.md                      # Architecture documentation
-
+```
 
 # CHAPTER 4 || FINAL NOTES || CHAPTER 4 
 
